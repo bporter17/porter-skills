@@ -1,0 +1,5 @@
+name: frontend_design
+title: Frontend Design
+description: Design distinctive user interfaces with deliberate choices about palette, typography and layout instead of templated defaults. Includes the merged UI engineering standards: component architecture, state management, accessibility, responsive design and verification checklists (references/ui-engineering/).
+category: Creative and media
+include_in_prompt: false

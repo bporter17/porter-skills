@@ -1,0 +1,20 @@
+name: figma_to_build_fidelity
+title: Figma to Build Fidelity
+description: Reproduce an approved Figma frame exactly in a built page or theme by deriving a visual spec and assets from the frame and passing a render overlay check before any preview.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: retired
+  evidence_handles:
+  - sirun_254794336b2b4b848cb89af42f4e18b1
+  - 634053365efabde40b3f155bbfe3ee7b896cb528e536040b112211c6e4bcd8a0
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: The merged verify_before_claim_or_delivery skill is the one discovered and used for Figma to build work, and no task in the 14 day window cites the retired figma_to_build_fidelity name as the governing skill.
+    window_days: 14
+  needs_review: false
+  rationale: Retirement half of the verification consolidation. Its method is preserved in full in the merged verify_before_claim_or_delivery skill, so the separate file is no longer needed.
+  review_after: 2026-12-04T01:53:01.196597+00:00
+  reviewed_at: 2026-11-20T01:53:01.196597+00:00
+  run_id: sirun_e52da3c55d3d4a52a80d97e7cd064abf

@@ -1,0 +1,5 @@
+name: wcag_accessibility_audit
+title: WCAG Accessibility Audit
+description: Accessibility evaluation as its own discipline — a WCAG 2.1/2.2 conformance audit across the POUR principles with automated and manual test checklists (keyboard, screen reader, visual, forms, semantics, ARIA), a P0-P4 priority matrix, and a remediation report. Adapted from mastepanoski/claude-skills (instruction content and reference docs only).
+category: Creative and media
+include_in_prompt: false

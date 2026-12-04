@@ -1,0 +1,5 @@
+name: sms_marketing
+title: SMS Marketing
+description: SMS, MMS, and WhatsApp marketing that explicitly covers Klaviyo SMS (plus Postscript/Attentive/Twilio) — TCPA express-consent rules, A2P 10DLC registration, quiet hours, STOP/HELP handling, flow templates with timing (cart/browse abandonment, post-purchase, win-back), and segment-cost math, with compliance, platform, and sequence references. Adapted from coreyhaines31/marketingskills (instruction content and references only).
+category: Business and marketing
+include_in_prompt: false

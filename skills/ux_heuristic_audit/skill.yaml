@@ -1,0 +1,5 @@
+name: ux_heuristic_audit
+title: UX Heuristic Audit
+description: Systematic usability evaluation of apps, websites, and interfaces against Nielsen's 10 heuristics — a heuristic-by-heuristic pass with 0-4 severity ratings, cross-heuristic pattern analysis, and a prioritized fix report. Adapted from mastepanoski/claude-skills (instruction content and reference checklists only).
+category: Creative and media
+include_in_prompt: false

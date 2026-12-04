@@ -1,0 +1,5 @@
+name: dashboard_data_visualization
+title: Dashboard Data Visualization
+description: Design data-dense dashboard widgets that do not mislead — question-first chart selection, operational semantics (severity order, freshness, stale and unknown states made visible), honest scales, and color that never carries meaning alone. Adapted from ryantsai/kkterm (instruction content only; product-specific branding removed).
+category: Creative and media
+include_in_prompt: false

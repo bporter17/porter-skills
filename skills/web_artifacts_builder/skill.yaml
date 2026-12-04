@@ -1,0 +1,5 @@
+name: web_artifacts_builder
+title: Web Artifacts Builder
+description: Plan and build elaborate multi component web artifacts with React, Tailwind CSS and shadcn/ui when a single file page is not enough.
+category: Creative and media
+include_in_prompt: false
